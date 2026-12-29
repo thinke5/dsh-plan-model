@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-plan-model
+      name: "@thinke5/dsh-plan-model"
