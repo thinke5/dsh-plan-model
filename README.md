@@ -2,6 +2,10 @@
 
 为 DeepSeek Harness Web 的原生计划模式临时切换主会话模型。规划和执行共享同一份历史；不另建代理，不改写冻结请求，不替换审批卡。自动切换默认关闭。
 
+| 输入区「计划」按钮 | 计划模型菜单 | 临时自定义 | 规划模型设置 |
+| :---: | :---: | :---: | :---: |
+| [![输入区计划按钮](https://raw.githubusercontent.com/thinke5/dsh-plan-model/main/docs/images/main.png)](https://github.com/thinke5/dsh-plan-model/blob/main/docs/images/main.png) | [![计划模型菜单](https://raw.githubusercontent.com/thinke5/dsh-plan-model/main/docs/images/menu.png)](https://github.com/thinke5/dsh-plan-model/blob/main/docs/images/menu.png) | [![本次临时选择](https://raw.githubusercontent.com/thinke5/dsh-plan-model/main/docs/images/temporary.png)](https://github.com/thinke5/dsh-plan-model/blob/main/docs/images/temporary.png) | [![规划模型设置](https://raw.githubusercontent.com/thinke5/dsh-plan-model/main/docs/images/setting.png)](https://github.com/thinke5/dsh-plan-model/blob/main/docs/images/setting.png) |
+
 ## 安装
 
 在已安装 DSH CLI 的环境中，将插件安装到指定 profile：
