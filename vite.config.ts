@@ -11,7 +11,8 @@ export default defineConfig({
       outDir: "lib",
       fixedExtension: false,
       clean: true,
-      dts: false,
+      dts: true,
+      sourcemap: true,
     },
     {
       name: "client",

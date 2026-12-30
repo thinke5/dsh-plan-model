@@ -1,18 +1,18 @@
-# dsh-plan-model · 0.1.0
+# @thinke5/dsh-plan-model
 
 为 DeepSeek Harness Web 的原生计划模式临时切换主会话模型。规划和执行共享同一份历史；不另建代理，不改写冻结请求，不替换审批卡。自动切换默认关闭。
 
-## 安装到已有 Web profile
+## 安装
 
-本地构建物不在 npm 发布。将压缩包解到一个**长期保留的独立目录**，在该目录的上一级执行（按实际包名替换）。不要在已有 `package` 目录上直接解包。
+在已安装 DSH CLI 的环境中，将插件安装到 Web profile：
 
 ```sh
-mkdir -p dsh-plan-model-0.1.0
-tar -xzf thinke5-dsh-plan-model-0.1.0.tgz -C dsh-plan-model-0.1.0 --strip-components=1
-dsh plugin --profile web add "$PWD/dsh-plan-model-0.1.0"
+dsh plugin --profile web add @thinke5/dsh-plan-model
 ```
 
-另一种方式：在源码目录运行 `pnpm install --frozen-lockfile` 和 `pnpm run build`，再用 `dsh plugin --profile web add "$PWD"`。使用对应的 Web profile，按宿主提示重启后刷新页面。卸载前先退出所有正在规划的会话并确认模型已恢复，再执行 `dsh plugin --profile web remove @thinke5/dsh-plan-model`。
+安装后按宿主提示重启并刷新页面。卸载前先退出所有正在规划的会话并确认模型已恢复，再执行 `dsh plugin --profile web remove @thinke5/dsh-plan-model`。
+
+本地开发：在源码目录运行 `pnpm install --frozen-lockfile` 和 `pnpm run build`，再用 `dsh plugin --profile web add "$PWD"`。
 
 ## 使用
 
@@ -31,7 +31,7 @@ dsh plugin --profile web add "$PWD/dsh-plan-model-0.1.0"
 
 ## 开发与验证
 
-基线：DSH `0.4.0-rc.1` / `a27af8b272`，Node.js 26、pnpm 12、Vite+ 1.12、TypeScript 7.1。构建生成双端入口，React 由宿主提供。
+基线：DSH `0.4.0-rc.1` / `a27af8b272`，已核对兼容 `0.4.1-alpha.1`（`c66d095128`）；`engines.dsh` 为 `>=0.4.0-rc.1 <1.0.0-0`。Node.js 26、pnpm 12、Vite+ 1.12、TypeScript 7.1。构建生成双端入口，React 由宿主提供。
 
 ```sh
 pnpm install --frozen-lockfile
