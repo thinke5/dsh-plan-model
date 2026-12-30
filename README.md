@@ -4,13 +4,25 @@
 
 ## 安装
 
-在已安装 DSH CLI 的环境中，将插件安装到 Web profile：
+在已安装 DSH CLI 的环境中，将插件安装到指定 profile：
+
+```sh
+dsh plugin --profile <profile> add @thinke5/dsh-plan-model
+```
+
+Web：
 
 ```sh
 dsh plugin --profile web add @thinke5/dsh-plan-model
 ```
 
-安装后按宿主提示重启并刷新页面。卸载前先退出所有正在规划的会话并确认模型已恢复，再执行 `dsh plugin --profile web remove @thinke5/dsh-plan-model`。
+桌面端：
+
+```sh
+dsh plugin --profile desktop add @thinke5/dsh-plan-model
+```
+
+安装后按宿主提示重启并刷新页面。卸载前先退出所有正在规划的会话并确认模型已恢复，再执行 `dsh plugin --profile web remove @thinke5/dsh-plan-model`（桌面端将 `web` 换成 `desktop`）。
 
 本地开发：在源码目录运行 `pnpm install --frozen-lockfile` 和 `pnpm run build`，再用 `dsh plugin --profile web add "$PWD"`。
 
